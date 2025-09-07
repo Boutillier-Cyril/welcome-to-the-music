@@ -1,0 +1,3 @@
+Restart php after modifying dependancies :
+symfony local:php:refresh
+

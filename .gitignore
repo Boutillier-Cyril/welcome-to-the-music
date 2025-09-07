@@ -1,73 +1,55 @@
-### react ###
-.DS_*
-*.log
-logs
-**/*.backup.*
-**/*.back.*
+# ----------------------
+# Symfony / PHP
+# ----------------------
+backend/vendor/
+backend/var/
+backend/.env
+backend.env.local
+backend/composer.lock
+backend/symfony.lock
+backend/.env.dev
+backend.env.*.local
+backend/.idea/
+backend/*.iml
+backend/.vscode/
+backend/.phpunit.result.cache
+backend/node_modules/
 
-node_modules
-bower_components
+# Composer
+/composer.lock
 
-*.sublime*
+# Symfony cache/logs
+/var/cache/
+/var/log/
+/var/sessions/
 
-psd
-thumb
-sketch
+# ----------------------
+# React / Node
+# ----------------------
+/frontend/node_modules/
+/frontend/build/
+/frontend/package-lock.json
+/frontend/.env
+/frontend/.env.local
+/frontend/.DS_Store
 
-### Symfony ###
-# Cache and logs (Symfony2)
-/app/cache/*
-/app/logs/*
-!app/cache/.gitkeep
-!app/logs/.gitkeep
+# ----------------------
+# Docker
+# ----------------------
+/docker-compose.override.yml
+**/docker-compose.override.yml
+**/docker-compose.override.yml
+**/Dockerfile.local
+**/docker-sync.yml
 
-# Email spool folder
-/app/spool/*
+# ----------------------
+# PostgreSQL
+# ----------------------
+/db_data/
+*.sql
 
-# Cache, session files and logs (Symfony3)
-/var/cache/*
-/var/logs/*
-/var/sessions/*
-!var/cache/.gitkeep
-!var/logs/.gitkeep
-!var/sessions/.gitkeep
-
-# Logs (Symfony4)
-/var/log/*
-!var/log/.gitkeep
-
-# Parameters
-/app/config/parameters.yml
-/app/config/parameters.ini
-
-# Managed by Composer
-/app/bootstrap.php.cache
-/var/bootstrap.php.cache
-/bin/*
-!bin/console
-!bin/symfony_requirements
-/vendor/
-
-# Assets and user uploads
-/web/bundles/
-/web/uploads/
-
-# PHPUnit
-/app/phpunit.xml
-/phpunit.xml
-
-# Build data
-/build/
-
-# Composer PHAR
-/composer.phar
-
-# Backup entities generated with doctrine:generate:entities command
-**/Entity/*~
-
-# Embedded web-server pid file
-/.web-server-pid
-
-### Symfony Patch ###
-/web/css/
-/web/js/
+# ----------------------
+# OS
+# ----------------------
+.DS_Store
+Thumbs.db
